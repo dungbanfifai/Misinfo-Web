@@ -1,0 +1,11 @@
+fastapi==0.165.0
+joblib @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_joblib_1788177170/work
+langdetect==1.0.9
+lightgbm @ file:///D:/bld/bld/rattler-build_lightgbm_1784518086/work
+numpy @ file:///D:/bld/bld/rattler-build_numpy_1779169235/work/dist/numpy-2.4.6-cp311-cp311-win_amd64.whl#sha256=1f5fa3c853dd01b13cacc0fd3cfdc827bb2f4cf73638f3949fcee463a6dc8304
+pandas @ file:///D:/bld/bld/rattler-build_pandas_1792679046/work
+scikit-learn @ file:///D:/bld/bld/rattler-build_scikit-learn_1790072988/work/dist/scikit_learn-1.9.1-cp311-cp311-win_amd64.whl#sha256=2dd5aa870d3a244148532514224d52da9875c03114898121eebf2e01a3ed6a99
+scipy @ file:///D:/bld/scipy-split_1779874050212/work/dist/scipy-1.17.1-cp311-cp311-win_amd64.whl#sha256=b7303dbff91581447e6473882e935d15f4f6d8c7afaae2f47a2d49e9c3940ea1
+torch==2.15.0
+transformers==5.22.1
+uvicorn==0.54.0

@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local data, created when the back end runs
+backend/history.db
+
+# Front end (once it exists)
+frontend/node_modules/
+frontend/build/
+
+# Secrets and local settings
+.env
