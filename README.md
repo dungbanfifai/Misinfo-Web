@@ -81,27 +81,18 @@ The pipeline in `model/` also trains a truthfulness-score model (0–5, LIAR onl
 
 ### 1. Get the code and the model files
 
-**From the submitted ZIP:** the ZIP holds the code and the small model files. The large files (the four DistilBERT
-models and the four feature builders, about 1.6 GB) are too big for the submission and are on OneDrive:
+The repository holds the code and the small model files. The large files (the four DistilBERT models and the
+four feature builders, about 1.6 GB) are attached to a GitHub release:
 
 **Download:** [model_weights.zip](https://github.com/dungbanfifai/Misinfo-Web/releases/tag/model-weights)
 
-1. Download the `model_weights` folder and unzip it.
-2. Copy its two folders, `04_features` and `05_models`, into `model/outputs/`. Choose **merge** if asked, so the
-   files already in the ZIP stay.
-3. Check that this file exists: `model/outputs/05_models/classification/covid/distilbert__covid/model.safetensors`
+1. Clone the repository: `git clone https://github.com/dungbanfifai/Misinfo-Web.git`
+2. Download `model_weights.zip` and unzip it.
+3. Copy its two folders, `04_features` and `05_models`, into `model/outputs/`. Choose **merge** if asked, so the
+   files already in the repository stay.
+4. Check that this file exists: `model/outputs/05_models/classification/covid/distilbert__covid/model.safetensors`
 
-**From GitHub:** the trained models are stored with [Git LFS](https://git-lfs.com). Install Git LFS **before**
-cloning, otherwise you get small placeholder files instead of the models:
-
-```bash
-git lfs install
-git clone https://github.com/dungbanfifai/Misinfo-Web.git
-```
-
-If the model files are only a few hundred bytes after cloning, run `git lfs pull` inside the repository.
-
-The evidence check's LLM (Qwen2.5-1.5B-Instruct) is not in either: it downloads from Hugging Face on the first
+The evidence check's LLM (Qwen2.5-1.5B-Instruct) is not in the release: it downloads from Hugging Face on the first
 start with a GPU.
 
 ### 2. Python environment
@@ -333,7 +324,7 @@ Example `POST /verify` body and response (same text rules as `/predict`):
 | Server log shows `envs\misinfo\...` paths in the GPU environment, or `/health` shows `"llm_loaded": false` on a GPU computer | Start the server with `python -m uvicorn ...`: the plain `uvicorn` launcher copied by `conda create --clone` still points to the original environment's Python |
 | `/verify` returns `"verdict": null` | The LLM is off: no GPU was found, or `LOAD_REMOTE_QWEN` is `0`. Check `torch.cuda.is_available()` in the active environment |
 | `W... triton not found` in the log | Harmless on Windows (an optional GPU speed-up tool) |
-| Model files are a few hundred bytes / loading fails | Git LFS was not installed before cloning: `git lfs install`, then `git lfs pull` |
+| Model files missing / loading fails | Download `model_weights.zip` from the release and copy its folders into `model/outputs/` |
 | Browser or script: `ERR_CONNECTION_REFUSED` / `actively refused it` | The back end is not running or still loading; wait for `Application startup complete` (a few minutes on the first GPU start). If `/docs` works but the page cannot connect, start it with `--host localhost` |
 | Browser: `blocked by CORS policy` | Open the front end at exactly `http://localhost:3000` |
 | `"11: JSON decode error"` in Swagger | The request body is not valid JSON: use straight double quotes and no raw line breaks inside the text |

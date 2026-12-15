@@ -22,3 +22,8 @@ frontend/.dev.vars
 __pycache__/
 .pytest_cache/
 *.pyc
+
+# Large model files: download them from the GitHub release instead
+*.safetensors
+model/outputs/04_features/**/*.joblib
+model/outputs/01_preprocess/welfake_cleaned.csv
