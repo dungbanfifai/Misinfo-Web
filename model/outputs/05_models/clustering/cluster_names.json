@@ -1,0 +1,53 @@
+{
+  "liar": {
+    "0": "Health care",
+    "1": "National comparisons",
+    "2": "Claims about politicians",
+    "3": "General / other",
+    "4": "General / other",
+    "5": "Jobs and the economy",
+    "6": "Claims about politicians",
+    "7": "Claims about politicians",
+    "8": "General / other",
+    "9": "Taxes and budgets",
+    "10": "Statistics claims",
+    "11": "Claims about politicians",
+    "12": "National comparisons",
+    "13": "State and local politics",
+    "14": "Jobs and the economy"
+  },
+  "welfake": {
+    "0": "US politics coverage",
+    "1": "Political commentary",
+    "2": "General / other",
+    "3": "International affairs",
+    "4": "FBI and justice investigations",
+    "5": "Elections and campaigns",
+    "6": "Government and legislation",
+    "7": "International affairs"
+  },
+  "covid": {
+    "0": "Coronavirus claims",
+    "1": "Health and prevention advice",
+    "2": "Case and testing statistics",
+    "3": "Case and testing statistics",
+    "4": "Coronavirus claims",
+    "5": "Politics and the pandemic",
+    "6": "Official health updates",
+    "7": "Case and testing statistics",
+    "8": "Official health updates",
+    "9": "General / other"
+  },
+  "fakenewsnet": {
+    "0": "Celebrity social media",
+    "1": "Celebrity relationships",
+    "2": "Celebrity relationships",
+    "3": "Celebrity relationships",
+    "4": "General / other",
+    "5": "Celebrity families",
+    "6": "Celebrity relationships",
+    "7": "Entertainment news",
+    "8": "Royal family",
+    "9": "TV and film"
+  }
+}

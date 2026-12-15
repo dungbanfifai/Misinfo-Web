@@ -7,7 +7,7 @@ DetectorFactory.seed = 0      # langdetect is random by default; a fixed seed gi
 
 MIN_WORDS = 5
 MAX_CHARS = 5000
-MIN_ENGLISH_LETTER_SHARE = 0.95   # at least 80% of the letters must be a-z
+MIN_ENGLISH_LETTER_SHARE = 0.95   # at least 95% of the letters must be a-z
 LANGDETECT_MIN_WORDS = 20        # langdetect is unreliable on short texts, so only use it for longer ones
 
 
@@ -36,3 +36,17 @@ def check_text(text: str) -> str:
         except LangDetectException:
             pass      # langdetect could not decide: accept, the letter rule already passed
     return text
+
+def truncate_text(text: str, max_chars: int = MAX_CHARS) -> tuple[str, bool]:
+    """Shorten text to max_chars, cutting at the end of a sentence when possible.
+    Returns (text, truncated). Used for text extracted from links and images."""
+    text = text.strip()
+    if len(text) <= max_chars:
+        return text, False
+    cut = text[:max_chars]
+    end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "), cut.rfind("\n"))
+    if end < max_chars // 2:              # no sentence end in the second half: cut at the last space instead
+        end = cut.rfind(" ")
+    if end <= 0:                          # no space either (e.g. Chinese text): cut exactly at the limit
+        end = max_chars - 1
+    return cut[:end + 1].strip(), True

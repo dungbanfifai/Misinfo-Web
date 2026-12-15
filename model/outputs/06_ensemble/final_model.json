@@ -1,0 +1,26 @@
+{
+  "experts": {
+    "liar": "distilbert",
+    "welfake": "distilbert",
+    "covid": "distilbert",
+    "fakenewsnet": "distilbert"
+  },
+  "order": [
+    "liar",
+    "welfake",
+    "covid",
+    "fakenewsnet"
+  ],
+  "combiner": "route_soft",
+  "weights": {
+    "liar": 0.6605,
+    "welfake": 0.9764,
+    "covid": 0.9446,
+    "fakenewsnet": 0.7968
+  },
+  "blender_file": "blender.joblib",
+  "calibrator_file": "calibrator.joblib",
+  "router_file": "router.joblib",
+  "unfamiliar_below": 0.6,
+  "chosen_by": "validation macro F1 averaged over the four datasets"
+}

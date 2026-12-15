@@ -1,0 +1,9 @@
+dataset,method,clusters,silhouette (higher better),Davies-Bouldin (lower better)
+liar,K-Means,15,0.0268,5.051
+liar,Gaussian Mixture,15,-0.005,8.138
+welfake,K-Means,8,0.0234,4.2829
+welfake,Gaussian Mixture,8,0.0046,6.3797
+covid,K-Means,10,0.0332,4.7807
+covid,Gaussian Mixture,10,0.0084,6.89
+fakenewsnet,K-Means,10,0.0394,4.2808
+fakenewsnet,Gaussian Mixture,10,0.0024,10.3367

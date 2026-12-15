@@ -1,0 +1,7 @@
+* text=auto
+*.pdf binary
+*.pkl binary
+*.sqlite3 binary
+*.joblib binary
+*.png binary
+*.gif binary

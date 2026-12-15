@@ -1,13 +1,24 @@
-# Python
-__pycache__/
-*.pyc
+# Assignment 2 model
+model/data/raw/
+*.npz
+*.npy
+bert_checkpoints_*/
+kaggle.json
 
-# Local data, created when the back end runs
+# Back end
 backend/history.db
+backend/try_verify.py
 
-# Front end (once it exists)
+# Front end
 frontend/node_modules/
 frontend/build/
+frontend/dist/
+frontend/.dev.vars
 
-# Secrets and local settings
+# General
+*.zip
 .env
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+*.pyc

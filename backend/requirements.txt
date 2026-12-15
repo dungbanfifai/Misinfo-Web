@@ -1,11 +1,22 @@
 fastapi==0.165.0
-joblib @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_joblib_1788177170/work
+joblib==1.6.0
 langdetect==1.0.9
-lightgbm @ file:///D:/bld/bld/rattler-build_lightgbm_1784518086/work
-numpy @ file:///D:/bld/bld/rattler-build_numpy_1779169235/work/dist/numpy-2.4.6-cp311-cp311-win_amd64.whl#sha256=1f5fa3c853dd01b13cacc0fd3cfdc827bb2f4cf73638f3949fcee463a6dc8304
-pandas @ file:///D:/bld/bld/rattler-build_pandas_1792679046/work
-scikit-learn @ file:///D:/bld/bld/rattler-build_scikit-learn_1790072988/work/dist/scikit_learn-1.9.1-cp311-cp311-win_amd64.whl#sha256=2dd5aa870d3a244148532514224d52da9875c03114898121eebf2e01a3ed6a99
-scipy @ file:///D:/bld/scipy-split_1779874050212/work/dist/scipy-1.17.1-cp311-cp311-win_amd64.whl#sha256=b7303dbff91581447e6473882e935d15f4f6d8c7afaae2f47a2d49e9c3940ea1
+lightgbm==4.7.0
+numpy==2.4.6
+pandas==3.1.0
+requests==2.34.2
+scikit-learn==1.9.1
+scipy==1.17.1
 torch==2.15.0
+trafilatura==2.4.0
 transformers==5.22.1
 uvicorn==0.54.0
+pytest==9.2.0
+httpx==0.28.1
+easyocr==1.7.2
+pillow==13.0.0
+python-multipart==0.0.34
+sentence-transformers==6.3.0
+pypdf==7.2.0
+accelerate==1.15.0
+bitsandbytes==0.50.2   # GPU only: 4-bit Qwen for /verify verdicts
